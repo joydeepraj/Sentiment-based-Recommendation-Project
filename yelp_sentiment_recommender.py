@@ -9,7 +9,7 @@ Dataset:
     https://www.kaggle.com/datasets/inigolopezrioboo/a-tripadvisor-dataset-for-nlp-tasks?select=New_York_reviews.csv
 
 Scope:
-    Restaurants in Toronto, Canada and Pittsburgh, Pennsylvania, USA.
+    Restaurants in Toronto, Canada and Pittsburgh, Pennsylvania, and New York, USA.
     Each city is processed independently.
 
 Implemented:
