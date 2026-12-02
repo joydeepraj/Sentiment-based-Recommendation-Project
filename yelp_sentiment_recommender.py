@@ -6,6 +6,7 @@ Sentiment-aware restaurant recommender based on:
 Dataset:
     Yelp Open Dataset (JSON Lines)
     https://www.yelp.com/dataset
+    https://www.kaggle.com/datasets/inigolopezrioboo/a-tripadvisor-dataset-for-nlp-tasks?select=New_York_reviews.csv
 
 Scope:
     Restaurants in Toronto, Canada and Pittsburgh, Pennsylvania, USA.
